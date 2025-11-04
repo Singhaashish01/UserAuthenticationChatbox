@@ -1,0 +1,31 @@
+<?page title="Login Page" contentType="text/html;charset=UTF-8"?>
+<zk>
+    <hbox width="100%" height="100%" align="center" pack="center">
+        <window title="Login Page" border="normal" width="400px" apply="com.iispl.controller.LoginComposer">
+
+            <vbox spacing="15px" width="100%" align="center">
+                <label value="Welcome! Please Login" style="font-weight:bold;"/>
+
+                <!-- Username -->
+                <hbox width="100%" pack="center" spacing="10px">
+                    <label value="Email:" width="100px"/>
+                    <textbox id="loginEmail" type="email" width="250px" placeholder="Enter your email"/>
+                </hbox>
+
+                <!-- Password -->
+                <hbox width="100%" pack="center" spacing="10px">
+                    <label value="Password:" width="100px"/>
+                    <textbox id="loginPassword" type="password" width="250px" placeholder="Enter your password"/>
+                </hbox>
+
+                <separator bar="true" width="100%"/>
+
+                <hbox align="center" pack="center" spacing="10px">
+                    <button id="loginBtn" label="Login" width="120px"/>
+                    <button id="signupBtn" label="Sign Up" width="120px"/>
+                </hbox>
+            </vbox>
+
+        </window>
+    </hbox>
+</zk>
